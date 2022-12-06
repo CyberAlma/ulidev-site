@@ -1,4 +1,8 @@
-Prueba1.js
+var hola = 1
 
-hola como estas
-esto es un archivo de prueba
+var a = 1 + 7;
+
+var b = 9*11;
+
+
+console.log ("hola como estas, cariño");
