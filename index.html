@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Full Stack Developer · Data Analyst · AI Automation</title>
+  <meta name="description" content="ULIDEV: Freelancer full-stack, analista de datos y especialista en automatización con IA. Desarrollo web, pipelines de datos y automatizaciones a medida." />
+  <meta name="keywords" content="ULIDEV, desarrollador fullstack, analista de datos, automatización IA, freelance, desarrollo web, ETL, machine learning, RPA" />
+  <meta name="author" content="ULIDEV" />
+  <meta property="og:title" content="Full Stack Developer · Data Analyst · AI Automation" />
+  <meta property="og:description" content="Soluciones a medida: aplicaciones web, análisis de datos y automatización con IA para empresas y startups." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://tu-dominio.com/img/logo-ulidev2.png" />
+  <meta property="og:url" content="https://tu-dominio.com" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- AÑADIDO: Font Awesome para iconos del chatbot y WhatsApp -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Inicio ULIDEV">
+        <!-- MEJORADO: Logo más grande y responsive mejorado -->
+        <img src="img/logo-ulidev5.png" alt="Logo ULIDEV" class="logo-img" width="200" height="200" />
+        <div class="brand-text">
+          <span class="brand-name"></span>
+          <span class="brand-tagline">Full Stack Developer · Data Analyst · AI Automation</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#services">Servicios</a>
+        <a href="#portfolio">Portafolio</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Introducción principal">
+    <div class="container hero-grid">
+      <div class="hero-copy" data-animate>
+        <h1>Construyo productos web, <span class="highlight">pipelines de datos</span> y automatizaciones con IA que impulsan resultados.</h1>
+        <p>Soy desarrollador full‑stack, analista de datos y especialista en automatizaciones con IA. Ayudo a startups y pymes a reducir costos, escalar procesos y extraer valor accionable de sus datos.</p>
+        <div class="cta-row">
+          <a class="btn cta-primary" href="#contact">Solicitar propuesta</a>
+          <a class="btn cta-secondary" href="#portfolio">Ver portafolio</a>
+          <!-- AÑADIDO: Botón para abrir chatbot -->
+          <button class="btn cta-chat" onclick="toggleChatbot()">
+            <i class="fas fa-robot"></i> Habla con ULibot
+          </button>
+        </div>
+        <div class="techs">
+          <span class="tech">React</span><span class="tech">Node.js</span><span class="tech">Python</span>
+          <span class="tech">FastAPI</span><span class="tech">SQL / BigQuery</span><span class="tech">Docker</span>
+          <span class="tech">TensorFlow / PyTorch</span><span class="tech">Airflow</span>
+        </div>
+      </div>
+
+      <figure class="hero-visual" data-animate>
+        <img src="img/hero1-mockup.png" alt="Mockup de dashboard y app ULIDEV" class="hero-img" />
+      </figure>
+    </div>
+  </section>
+
+  <main>
+    <!-- Sobre mí -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title" data-animate>Sobre mí</h2>
+        <div class="card" data-animate>
+          <p>Soy desarrollador con +6 años de experiencia construyendo productos digitales y pipelines de datos para equipos remote-first. Trabajo con metodologías ágiles y entrego código probado y documentado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title" class="section-title" data-animate>Servicios</h2>
+        <div class="grid-3">
+          <article class="card service" data-animate>
+            <h3>Desarrollo Full‑Stack</h3>
+            <p>Aplicaciones web performance‑first, interfaces accesibles y APIs escalables.</p>
+          </article>
+          <article class="card service" data-animate>
+            <h3>Análisis de Datos</h3>
+            <p>Pipelines ETL/ELT, modelado de datos y dashboards accionables.</p>
+          </article>
+          <article class="card service" data-animate>
+            <h3>Automatización con IA</h3>
+            <p>Automatizaciones RPA + modelos de ML para clasificación y predicción.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section id="portfolio" class="section" aria-labelledby="portfolio-title">
+      <div class="container">
+        <h2 id="portfolio-title" class="section-title" data-animate>Portafolio – casos de éxito</h2>
+        <div class="portfolio">
+          <figure class="work" data-animate>
+            <div class="work-img" style="background-image:url('img/project1.png')"></div>
+            <figcaption class="meta">Plataforma de analytics</figcaption>
+          </figure>
+          <figure class="work" data-animate>
+            <div class="work-img" style="background-image:url('img/project2.png')"></div>
+            <figcaption class="meta">App SaaS</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title" data-animate>Contacto</h2>
+        <div class="contact-grid">
+          <form action="/api/contact" method="POST" class="card" data-animate>
+            <label for="name">Nombre</label>
+            <input id="name" type="text" name="name" required />
+            <label for="email">Correo</label>
+            <input id="email" type="email" name="email" required />
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <button class="btn cta-primary" type="submit">Enviar mensaje</button>
+          </form>
+
+          <aside class="card highlight-card" data-animate>
+            <h4>Servicios destacados</h4>
+            <p>Soluciones entregadas llave en mano, con énfasis en calidad, seguridad y escalabilidad.</p>
+            <ul class="bulleted">
+              <li>Aplicaciones web modernas</li>
+              <li>Pipelines ETL/ELT y dashboards</li>
+              <li>Automatizaciones con IA y RPA</li>
+            </ul>
+            <a class="btn cta-secondary" href="#services">Empezar proyecto</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> ULIDEV – Freelance</div>
+      <div class="social">
+        <a href="https://linkedin.com/in/tu-perfil">LinkedIn</a>
+        <a href="https://github.com/tu-usuario">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AÑADIDO: Widget de ChatBot ULibot -->
+  <div id="chatbot-container" class="chatbot-container">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">
+        <i class="fas fa-robot"></i>
+      </div>
+      <div class="chatbot-info">
+        <h4>ULibot</h4>
+        <span class="chatbot-status">Tu asistente inteligente</span>
+      </div>
+      <button class="chatbot-close" onclick="toggleChatbot()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    
+    <div class="chatbot-messages" id="chatbot-messages">
+      <div class="message bot-message">
+        <div class="message-content">
+          ¡Hola! Soy ULibot 🤖, tu asistente inteligente de ULIDEV. Estoy aquí para ayudarte con:
+          <br><br>
+          💼 <strong>Asesoría comercial</strong> - Encuentra la solución perfecta para tu negocio<br>
+          🛠️ <strong>Consultoría técnica</strong> - Resuelve dudas sobre nuestros servicios<br>
+          📈 <strong>Estrategia digital</strong> - Descubre cómo impulsar tu negocio con tecnología
+          <br><br>
+          ¿En qué puedo ayudarte hoy?
+        </div>
+      </div>
+    </div>
+    
+    <div class="chatbot-input">
+      <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje...">
+      <button onclick="sendMessage()">
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+    
+    <!-- AÑADIDO: Botones de acción rápida -->
+    <div class="quick-actions">
+      <button onclick="sendQuickMessage('Quiero una web personalizada')">🌐 Web personalizada</button>
+      <button onclick="sendQuickMessage('Necesito analizar mis datos')">📊 Análisis de datos</button>
+      <button onclick="sendQuickMessage('Quiero automatizar procesos')">⚡ Automatización</button>
+    </div>
+  </div>
+
+  <!-- AÑADIDO: Botón flotante del chatbot -->
+  <div class="chatbot-toggle" id="chatbot-toggle" onclick="toggleChatbot()">
+    <i class="fas fa-robot"></i>
+    <div class="notification-badge" id="notification-badge">1</div>
+  </div>
+
+  <!-- AÑADIDO: Botón de WhatsApp flotante -->
+  <a href="https://wa.me/1234567890?text=Hola%2C%20me%20interesa%20conocer%20más%20sobre%20sus%20servicios" 
+     class="whatsapp-float" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Observer para animaciones
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+
+    // AÑADIDO: Sistema de ChatBot ULibot con 3 agentes
+    let chatbotOpen = false;
+    let currentAgent = 'sales'; // sales, technical, strategic
+    let messageCount = 0;
+    let agentMessageCount = 0;
+
+    // Configuración de agentes
+    const agents = {
+      sales: {
+        name: "Asesor Comercial",
+        responses: [
+          "¡Excelente! Me especializo en conectar tu negocio con las soluciones tecnológicas perfectas. ",
+          "Perfecto, entiendo tu necesidad. Basándome en mi experiencia ayudando a empresas similares, ",
+          "¡Genial! Esta es exactamente el tipo de consulta que más me gusta resolver. "
+        ],
+        closingPhrases: [
+          "¿Te gustaría agendar una llamada de 15 minutos para definir el alcance y presupuesto?",
+          "¿Cuándo podrías tener una reunión rápida para ver exactamente lo que necesitas?",
+          "¿Te parece si coordinamos una videollamada esta semana para revisar tu proyecto?"
+        ]
+      },
+      technical: {
+        name: "Consultor Técnico",
+        responses: [
+          "Desde el punto de vista técnico, puedo ayudarte a entender cómo implementar esto. ",
+          "Técnicamente hablando, la solución más eficiente para tu caso sería ",
+          "Como especialista técnico, te explico las opciones disponibles: "
+        ]
+      },
+      strategic: {
+        name: "Consejero Estratégico", 
+        responses: [
+          "Estratégicamente, esto puede transformar completamente tu negocio. ",
+          "Desde una perspectiva de crecimiento empresarial, implementar esto te permitirá ",
+          "El impacto estratégico de esta decisión en tu ROI será significativo porque "
+        ]
+      }
+    };
+
+    // AÑADIDO: Función para alternar chatbot
+    function toggleChatbot() {
+      const container = document.getElementById('chatbot-container');
+      const toggle = document.getElementById('chatbot-toggle');
+      const badge = document.getElementById('notification-badge');
+      
+      chatbotOpen = !chatbotOpen;
+      container.classList.toggle('open');
+      
+      if (chatbotOpen) {
+        toggle.style.display = 'none';
+        badge.style.display = 'none';
+        document.getElementById('chatbot-input').focus();
+      } else {
+        toggle.style.display = 'flex';
+      }
+    }
+
+    // AÑADIDO: Función para enviar mensajes
+    function sendMessage() {
+      const input = document.getElementById('chatbot-input');
+      const message = input.value.trim();
+      
+      if (!message) return;
+      
+      addMessage(message, 'user');
+      input.value = '';
+      
+      setTimeout(() => {
+        const response = generateBotResponse(message);
+        addMessage(response, 'bot');
+      }, 1000);
+    }
+
+    // AÑADIDO: Función para mensajes rápidos
+    function sendQuickMessage(message) {
+      addMessage(message, 'user');
+      setTimeout(() => {
+        const response = generateBotResponse(message);
+        addMessage(response, 'bot');
+      }, 1000);
+    }
+
+    // AÑADIDO: Función para agregar mensajes al chat
+    function addMessage(content, sender) {
+      const messagesContainer = document.getElementById('chatbot-messages');
+      const messageDiv = document.createElement('div');
+      messageDiv.className = `message ${sender}-message`;
+      
+      const messageContent = document.createElement('div');
+      messageContent.className = 'message-content';
+      messageContent.innerHTML = content;
+      
+      messageDiv.appendChild(messageContent);
+      messagesContainer.appendChild(messageDiv);
+      
+      messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    }
+
+    // AÑADIDO: Función para generar respuestas del bot
+    function generateBotResponse(userMessage) {
+      messageCount++;
+      agentMessageCount++;
+      
+      // Determinar el agente actual basado en el mensaje y contexto
+      if (userMessage.toLowerCase().includes('web') || userMessage.toLowerCase().includes('página')) {
+        currentAgent = 'strategic';
+        agentMessageCount = 1;
+      } else if (userMessage.toLowerCase().includes('datos') || userMessage.toLowerCase().includes('analizar')) {
+        currentAgent = 'strategic';
+        agentMessageCount = 1;
+      } else if (userMessage.toLowerCase().includes('automatizar') || userMessage.toLowerCase().includes('proceso')) {
+        currentAgent = 'strategic';
+        agentMessageCount = 1;
+      } else if (userMessage.toLowerCase().includes('cómo') || userMessage.toLowerCase().includes('técnico')) {
+        currentAgent = 'technical';
+        agentMessageCount = 1;
+      }
+
+      // Cambiar a agente de ventas después de 3 respuestas
+      if (agentMessageCount > 3 && currentAgent !== 'sales') {
+        currentAgent = 'sales';
+        agentMessageCount = 1;
+      }
+
+      let response = generateAgentResponse(userMessage, currentAgent, agentMessageCount);
+      
+      return response;
+    }
+
+    // AÑADIDO: Función para generar respuesta específica por agente
+    function generateAgentResponse(userMessage, agent, count) {
+      const agentConfig = agents[agent];
+      let response = `<strong>${agentConfig.name}:</strong><br>`;
+      
+      if (agent === 'sales') {
+        const randomResponse = agentConfig.responses[Math.floor(Math.random() * agentConfig.responses.length)];
+        const randomClosing = agentConfig.closingPhrases[Math.floor(Math.random() * agentConfig.closingPhrases.length)];
+        response += randomResponse + randomClosing;
+      } else if (agent === 'technical') {
+        response += agentConfig.responses[Math.min(count - 1, 2)] + getTechnicalResponse(userMessage);
+      } else if (agent === 'strategic') {
+        response += agentConfig.responses[Math.min(count - 1, 2)] + getStrategicResponse(userMessage);
+      }
+      
+      return response;
+    }
+
+    // AÑADIDO: Respuestas técnicas específicas
+    function getTechnicalResponse(message) {
+      if (message.toLowerCase().includes('web')) {
+        return "utilizaríamos React/Next.js para el frontend, Node.js para el backend, y un stack moderno que garantice performance y escalabilidad.";
+      } else if (message.toLowerCase().includes('datos')) {
+        return "implementaríamos pipelines ETL con Python/Pandas, bases de datos optimizadas y dashboards interactivos con herramientas como Plotly o D3.js.";
+      } else if (message.toLowerCase().includes('automatizar')) {
+        return "desarrollaríamos bots RPA personalizados y modelos de ML usando TensorFlow/PyTorch para automatizar tus procesos específicos.";
+      }
+      return "la implementación técnica se adaptará completamente a tus necesidades específicas y infraestructura actual.";
+    }
+
+    // AÑADIDO: Respuestas estratégicas específicas
+    function getStrategicResponse(message) {
+      if (message.toLowerCase().includes('web')) {
+        return "una web personalizada puede aumentar tu conversión hasta un 200%, mejorar tu credibilidad y posicionarte por encima de la competencia que usa templates genéricos.";
+      } else if (message.toLowerCase().includes('datos')) {
+        return "el análisis estratégico de datos te permite identificar oportunidades ocultas, predecir tendencias y tomar decisiones basadas en evidencia real, no intuición.";
+      } else if (message.toLowerCase().includes('automatizar')) {
+        return "automatizar procesos puede reducir costos operativos hasta un 60% y liberar a tu equipo para tareas de mayor valor estratégico.";
+      }
+      return "implementar la tecnología adecuada puede ser el diferenciador que transforme tu negocio y te dé ventaja competitiva sostenible.";
+    }
+
+    // AÑADIDO: Event listener para Enter en el input
+    document.addEventListener('DOMContentLoaded', function() {
+      const input = document.getElementById('chatbot-input');
+      if (input) {
+        input.addEventListener('keypress', function(e) {
+          if (e.key === 'Enter') {
+            sendMessage();
+          }
+        });
+      }
+    });
+
+    // AÑADIDO: Mostrar notificación inicial después de 10 segundos
+    setTimeout(() => {
+      if (!chatbotOpen) {
+        const badge = document.getElementById('notification-badge');
+        badge.style.display = 'block';
+        badge.style.animation = 'bounce 2s infinite';
+      }
+    }, 10000);
+  </script>
+</body>
+</html>
